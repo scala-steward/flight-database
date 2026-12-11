@@ -62,7 +62,7 @@ val http4sApiDeps = Seq(
 // `app`: the concrete server that actually binds a port (ember-client was unused — dropped)
 val http4sServerDeps = Seq("org.http4s" %% "http4s-ember-server" % http4sVersion)
 
-val enumeratumDeps = Seq("com.beachape" %% "enumeratum" % "1.9.8")
+val enumeratumDeps = Seq("com.beachape" %% "enumeratum" % "1.9.9")
 
 // Scalar's browser bundle for /docs, served from the classpath (no CDN). scalar-core is
 // Scalar's first-party artifact (not the community npm->Maven mirror) — its version tracks
