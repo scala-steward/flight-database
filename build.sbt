@@ -83,7 +83,7 @@ val flywayDeps = Seq(
   "org.flywaydb" % "flyway-database-postgresql" % flywayVersion
 )
 
-val loggingDeps = Seq("com.typesafe.scala-logging" %% "scala-logging" % "3.9.6")
+val loggingDeps = Seq("com.typesafe.scala-logging" %% "scala-logging" % "4.0.0")
 val loggingRuntimeDeps = Seq("org.slf4j"           % "slf4j-reload4j" % "2.0.20") // binding — app only
 
 val commonsIoDeps = Seq("commons-io" % "commons-io" % "2.22.0")
